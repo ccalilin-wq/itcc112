@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My IT Blog - Information Technology Insights</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #4b5688 0%, #4d3069 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-6 py-2">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                  
+                    <h1 class="text-3xl font-bold">Xtian</h1>
+                </div>
+                <nav class="flex space-x-6">
+                    <button id="home-btn" class="nav-btn px-4 py-2 rounded-lg transition duration-300" onclick="showPage('home')">
+                        Home
+                    </button>
+                    <button id="ai-btn" class="nav-btn px-4 py-2 rounded-lg transition duration-300" onclick="showPage('entry1')">  
+                        Entry 1
+                    </button>
+                    <button id="security-btn" class="nav-btn px-4 py-2 rounded-lg transition duration-300" onclick="showPage('entry2')">
+                        Entry 2
+                    </button>
+                      <button id="security-btn" class="nav-btn px-4 py-2 rounded-lg transition duration-300" onclick="showPage('entry3')">
+                        Entry 3
+                    </button>
+                      <button id="security-btn" class="nav-btn px-4 py-2 rounded-lg transition duration-300" onclick="showPage('entry4')">
+                        Entry 4
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto px-6 py-12 max-w-4xl">
+        
+        <!-- HOME PAGE -->
+        <div id="home-page" class="page-content">
+            <!-- Welcome Section -->
+            <section class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Welcome</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                   
+                </p>
+            </section>
+
+            <!-- Blog Posts Grid -->
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <!-- Entry 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer transform hover:scale-105 transition duration-300" onclick="showPage('entry1')">
+                    <div class="bg-gradient-to-r from-blue-500 to-purple-600 h-48 flex items-center justify-center">
+                        <span class="text-6xl">📇</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Entry 1: A Journey of Discovery: Reflecting on My First Meeting</h3>
+                        <p class="text-gray-600 mb-4">
+                            The Journey Begins: A Night of Anticipation
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-blue-600 font-semibold">Project Management</span>
+                            <span class="text-blue-600 font-semibold">Read More →</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Entry 1-->    
+                <!-- Entry 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer transform hover:scale-105 transition duration-300" onclick="showPage('entry2')">
+                    <div class="bg-gradient-to-r from-yellow-500 to-orange-600 h-48 flex items-center justify-center">
+                        <span class="text-6xl">👨🏻‍💻</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Entry 2: Virtual Collaboration and Professional Growth</h3>
+                        <p class="text-gray-600 mb-4">
+                           The Lens of Academic Practice
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-red-600 font-semibold">Academic Practice</span>
+                            <span class="text-red-600 font-semibold">Read More →</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Entry 2-->
+                 <!-- Entry 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer transform hover:scale-105 transition duration-300" onclick="showPage('entry3')">
+                    <div class="bg-gradient-to-r from-orange-500 to-blue-600 h-48 flex items-center justify-center">
+                        <span class="text-6xl">💭</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Entry 3: A Day Away From Class</h3>
+                        <p class="text-gray-600 mb-4">
+                           Balancing Fever, Family, and Projects
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-red-600 font-semibold">Balancing Responsibilities</span>
+                            <span class="text-red-600 font-semibold">Read More →</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Entry 3-->
+                 <!-- Entry 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer transform hover:scale-105 transition duration-300" onclick="showPage('entry4')">
+                    <div class="bg-gradient-to-r from-blue-500 to-purple-600 h-48 flex items-center justify-center">
+                        <span class="text-6xl">☕</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Entry 4: Sleepless Preparation and the Weight of Presentation</h3>
+                        <p class="text-gray-600 mb-4">
+                           A Day of Travel, Panic, and Lessons Learned
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-red-600 font-semibold">Resilience</span>
+                            <span class="text-red-600 font-semibold">Read More →</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- End of Entry 4-->
+            </div>
+        </div>
+
+        <!-- Entry 1 -->
+        <div id="entry1-page" class="page-content" style="display: none;">
+            <article class="bg-white rounded-xl shadow-lg p-8 mb-12">
+                <!-- Post Header -->
+                <header class="mb-8 text-center border-b border-gray-200 pb-6">
+                    <h1 class="text-4xl font-bold text-gray-800 mb-4">
+                        <!-- REPLACE WITH YOUR AI BLOG TITLE -->
+                        Entry 1: A Journey of Discovery: Reflecting on My First Meeting with Our Project Management Facilitator
+                    </h1>
+                    <div class="flex items-center justify-center space-x-4 text-gray-600">
+                        <span>📅 September 27, 2025</span>
+                        <span>•</span>
+                        <span>👤 Christian Rey Alilin</span>
+                        <span>•</span>
+                        <span>🏷️ Project Management</span>
+                    </div>
+                </header>
+
+                <!-- Post Content -->
+                <div class="prose prose-lg max-w-none">
+                    <!-- REPLACE THIS SECTION WITH YOUR AI BLOG CONTENT -->
+                
+                    <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Journey Begins: A Night of Anticipation</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        As I reflect on that pivotal day in September, I realize that the journey began long before I stepped foot into the classroom. It started at 10 PM on September 12th, when my colleague and I made our way to the bus station in Butuan City, armed with nothing but our academic enthusiasm and the anticipation of what lay ahead. The seven-hour journey to Davao was more than just a physical transition from one city to another; it represented a bridge between my familiar comfort zone and the unknown territories of advanced learning that awaited me.
+The overnight bus ride gave me ample time to contemplate what this semester would bring. As a Master in Information Technology student, I had certain expectations about academic rigor and the depth of knowledge I would encounter. However, nothing could have prepared me for the transformative experience that was about to unfold, particularly in my second subject of the day – ITCC 112 Advanced Technology and Project Management.
+The rhythmic hum of the bus engine and the passing landscape outside my window served as a backdrop for my thoughts. I found myself questioning whether I was adequately prepared for the challenges ahead. The investment of time, energy, and resources required for this educational pursuit weighed heavily on my mind. Seven hours of travel for each face-to-face session represented a significant commitment, one that I hoped would yield proportional returns in terms of learning and personal growth.
+                    </p>
+
+                            <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Dawn of a New Academic Chapter</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                       As we approached Davao around 6 AM, the city was just beginning to stir. The familiar sights and sounds of morning activity – vendors setting up their stalls, early commuters making their way to work, and the general hustle and bustle of urban life – created an atmosphere of possibility and new beginnings. My colleague and I decided to have breakfast at a local carenderia near the campus, a decision that proved to be more meaningful than we initially realized.
+Sitting in that modest eatery, surrounded by the authentic flavors of local cuisine and the chatter of regular patrons, I felt a sense of grounding. This simple meal served as a moment of calm before the storm of academic activities that awaited us. It was here that I began to process the significance of the day ahead and the commitment I had made to my educational journey.
+The carenderia experience also reminded me of the importance of staying connected to local culture and community, even as we pursue higher education and advanced technological knowledge. This balance between academic advancement and cultural rootedness would later prove to be a recurring theme in my reflections on the facilitator's approach to teaching.
+                    </p>
+
+                    <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">First Impressions and Initial Challenges</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        The first subject of the day presented its own set of challenges, particularly when I was called upon to be the first student to present our semester project. Standing before my classmates and instructor, I felt the familiar mix of nervousness and excitement that accompanies academic presentations. This experience served as an important warm-up for what was to come, helping me gauge my readiness for the academic rigor expected at this level.
+However, it was the transition to our second subject – ITCC 112 Advanced Technology and Project Management – that truly marked the beginning of something special. As we entered the classroom for what would become the highlight of our academic day, I found myself curious about who would be guiding us through this critical subject. Project management, after all, represents a crucial skill set for any IT professional, and I was eager to learn from someone with real-world experience and academic expertise.
+                    </p>
+
+                    
+                    <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Facilitator: A Study in Contrasts</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        When our facilitator entered the room, my first impression was one of pleasant surprise. Contrary to the stern, intimidating academic figure I might have expected, I encountered someone who was surprisingly jolly and approachable. His demeanor immediately set a tone that was both welcoming and engaging, creating an atmosphere where learning could flourish without the barrier of excessive formality.
+What struck me most profoundly was the apparent contradiction between his jovial exterior and what I sensed was a deeply professional core. Behind the smiles and the entertaining exchanges, I could perceive a person with serious academic standards and professional expectations. This realization was both exciting and slightly nerve-wracking. It suggested that while the learning environment would be enjoyable and engaging, the academic standards would be uncompromising.
+This duality in the facilitator's personality made me reflect on the complexity of effective teaching. The ability to maintain high professional standards while creating an environment that encourages participation and reduces anxiety is a rare skill. It requires a deep understanding of human psychology, pedagogical principles, and subject matter expertise. Observing this balance in action was, in itself, a valuable learning experience.
+                    </p>
+                    
+
+                      <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Art of Engagement: Introduction and Exchange</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        The introduction session that followed was unlike any I had experienced in my academic journey thus far. Rather than a dry recitation of course objectives and requirements, we were treated to what felt more like a dynamic conversation among colleagues. The facilitator encouraged us to share not just our names and backgrounds, but our perspectives, experiences, and even our concerns about the subject matter.
+This approach immediately broke down the traditional hierarchical barriers that often exist between instructor and students. By creating space for genuine dialogue, the facilitator demonstrated a teaching philosophy that values collaborative learning over passive information transfer. Each classmate's contribution added layers to our collective understanding of what we hoped to achieve in the course.
+The entertaining nature of these exchanges served a purpose beyond mere ice-breaking. It established a classroom culture where mistakes could be made without fear of ridicule, where questions could be asked without hesitation, and where creative thinking would be valued over rigid adherence to predetermined answers. This environment would prove crucial for the learning activities that followed.
+                    </p>
+
+                      <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Professional Standards Beneath the Surface</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                       Despite the lighthearted atmosphere, I couldn't shake the feeling that our facilitator maintained very high professional standards. This intuition created a healthy tension within me – I was comfortable enough to participate actively, yet motivated by the desire to meet expectations that I sensed were quite demanding.
+This realization sparked an internal dialogue about my own academic performance and goals. I found myself questioning whether I would be able to rise to the challenge and achieve the high passing grade I hoped for. The fear of disappointing both myself and the facilitator became a driving force for engagement and effort.
+Looking back, I recognize this as a masterful balancing act on the facilitator's part. By combining approachability with high expectations, he created conditions that encouraged maximum effort without paralyzing anxiety. This approach challenged me to reconsider my own assumptions about motivation and learning environments.
+                    </p>
+
+                            <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Unexpected Test: A Lesson in Semantics and Perspective</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                      As our session neared its conclusion, the facilitator made an announcement that would become one of the most memorable moments of the day. He stated, with apparent conviction, that he would never give tests in his class. This declaration was met with visible relief from several classmates, myself included. The prospect of a test-free learning environment seemed almost too good to be true.
+However, our relief was short-lived. Almost immediately after making this statement, the facilitator asked us to take out a piece of paper for what he called an "activity." The collective realization that dawned on the class was both amusing and enlightening. I couldn't help but voice the obvious contradiction: "Sir, you said you don't give tests?"
+The facilitator's response was brilliant in its simplicity. By reframing the exercise as an "activity" rather than a "test," he demonstrated several important principles simultaneously. First, he showed us the power of language and perception in shaping our experiences. The same intellectual challenge could be perceived as either threatening (a test) or engaging (an activity) depending on how it was framed.
+Second, he illustrated the importance of maintaining a sense of humor and playfulness in learning environments. Our laughter in response to his semantic sleight-of-hand created a moment of shared joy that made the subsequent challenge more approachable.
+                    </p>
+
+
+
+                            <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Nine-Dot Challenge: Thinking Outside the Box</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                    The activity itself – connecting nine dots arranged in a 3x3 grid without lifting the pen – proved to be far more than a simple puzzle. It was a masterclass in creative problem-solving and the importance of challenging our assumptions. As I stared at those nine dots, arranged in their neat, symmetrical pattern, I found myself trapped by invisible boundaries that existed only in my mind.
+The phrase "thinking outside the box" took on literal meaning as I struggled with this challenge. My initial attempts were constrained by the assumption that the solution must exist within the implied square formed by the outer dots. This self-imposed limitation prevented me from seeing the actual solution, which required extending lines beyond the perceived boundaries of the dot array.
+Watching my classmates grapple with the same challenge was equally instructive. I could see the same mental constraints operating in their approaches, the same assumptions limiting their perspective. We were all trapped by our preconceptions about how the puzzle should be solved.
+When one of our classmates finally achieved the breakthrough and demonstrated the correct solution, the collective "aha!" moment was palpable. The solution, once revealed, seemed so obvious that it was almost embarrassing that we had all struggled with it. Yet this embarrassment was quickly replaced by a deeper appreciation for the lesson being taught.
+                    </p>
+
+
+
+                            <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Lessons in Humility and Continuous Learning</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                      Being beaten to the solution by a classmate was a humbling experience that served as an important reminder about the nature of learning and competition in academic environments. My initial disappointment at not being the first to solve the puzzle quickly gave way to admiration for my classmate's breakthrough and appreciation for the collective learning experience we had shared.
+This moment taught me valuable lessons about ego, collaboration, and the true purpose of academic challenges. The goal was not to demonstrate individual superiority but to engage with complex problems and learn from the process of grappling with them. The fact that someone else solved it first didn't diminish the value of my own thinking process or the insights I gained along the way.
+Moreover, witnessing another student's success reminded me that every classmate brings unique perspectives and problem-solving approaches to our shared learning experience. The diversity of thought and experience within our cohort represents a resource that I should embrace rather than view as competition.
+                    </p>
+
+
+
+
+
+                        <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Broader Implications: Project Management and Creative Thinking</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                      As I reflected on the nine-dot challenge in the context of our project management course, I began to see deeper connections between this simple puzzle and the complex challenges we would face as IT professionals. Project management, after all, requires the ability to see beyond conventional boundaries, to find creative solutions to resource constraints, and to challenge assumptions about what is possible.
+The facilitator's choice of this particular activity was clearly intentional. In project management, we often find ourselves constrained by perceived limitations – budget restrictions, timeline pressures, resource availability, or organizational policies. The ability to think creatively within and around these constraints is essential for project success.
+The puzzle also highlighted the importance of persistence and multiple perspectives in problem-solving. In real-world project management scenarios, the first solution we consider is rarely the optimal one. The willingness to continue exploring alternatives, to question our initial assumptions, and to remain open to unconventional approaches can make the difference between project success and failure.
+                    </p>
+
+                        <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Personal Growth and Self-Reflection</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                      The day's experiences prompted significant self-reflection about my approach to learning and problem-solving. I realized that I had been carrying certain assumptions about academic environments, teaching methods, and the nature of intellectual challenges. The facilitator's approach forced me to question these assumptions and remain open to new ways of thinking about education and professional development.
+I also recognized areas where I needed to grow. My initial nervousness about meeting the facilitator's expectations revealed my own insecurities about academic performance and professional competence. While some level of performance anxiety can be motivating, I realized that excessive worry could actually impede my ability to learn and grow.
+The experience also highlighted the importance of maintaining curiosity and playfulness in learning. The facilitator's jovial approach and the entertaining nature of our interactions reminded me that learning doesn't have to be a grim, serious affair. Joy and humor can actually enhance the learning process by reducing anxiety and increasing engagement.
+                    </p>
+
+
+
+                        <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Building Relationships and Community</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                      Beyond the specific lessons learned, this first meeting established the foundation for relationships that would prove crucial throughout the semester. The facilitator's approach to creating an inclusive, engaging environment helped break down barriers between classmates and fostered a sense of shared purpose and community.
+I left that day with a better understanding not just of the subject matter we would be covering, but of the people I would be learning alongside. The collaborative nature of our problem-solving efforts and the shared laughter over the "test versus activity" episode created bonds that would support our learning throughout the semester.
+                    </p>
+
+
+
+
+                                 <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Conclusion: A Foundation for Growth</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                     That first meeting with our Advanced Technology and Project Management facilitator established much more than the parameters for a single course. It created a foundation for thinking differently about learning, problem-solving, and professional development. The combination of high expectations and supportive environment, serious academic content and playful delivery, individual challenge and collaborative learning, provided a model for the kind of educational experience that can truly transform students.
+The nine-dot puzzle, with its lesson about thinking outside perceived boundaries, became a metaphor for the entire experience. Just as the solution required extending beyond the implied constraints of the dot array, meaningful learning requires us to extend beyond our comfort zones, question our assumptions, and remain open to unexpected possibilities.
+As I continue my journey as a Master in Information Technology student, I carry with me the lessons learned from that memorable first meeting. The investment in time, energy, and resources required for face-to-face learning has already proven its worth through the quality of engagement and the depth of learning achieved in just one session.
+The facilitator's approach reminded me that education at its best is not just about transferring information from instructor to student, but about creating conditions where transformation becomes possible. In establishing an environment that balanced challenge with support, professionalism with playfulness, and individual growth with collaborative learning, our facilitator demonstrated the art of truly effective teaching.
+Looking ahead, I am filled with anticipation for the continued learning journey that lies before us. If this first meeting is any indication, the semester promises to be one of significant growth, meaningful challenge, and transformative learning experiences. The foundation has been laid; now it is time to build upon it with dedication, curiosity, and an unwavering commitment to thinking outside the box.
+                    </p>
+
+
+            
+                 
+                </div>
+
+                <!-- Post Footer -->
+                <footer class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">ITCC 112</span>
+                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Project Management</span>
+                        <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Technology</span>
+                    </div>
+                </footer>
+            </article>
+        </div>
+
+           <!-- END of Entry 1 -->
+
+        <!-- Entry 2 -->
+        <div id="entry2-page" class="page-content" style="display: none;">
+            <article class="bg-white rounded-xl shadow-lg p-8 mb-12">
+                <!-- Post Header -->
+                <header class="mb-8 text-center border-b border-gray-200 pb-6">
+                    <h1 class="text-4xl font-bold text-gray-800 mb-4">
+                        <!-- REPLACE WITH YOUR SECURITY BLOG TITLE -->
+                        Entry 2: Virtual Collaboration and Professional Growth: Reflecting on Project Management Through the Lens of Academic Practice
+                    </h1>
+                    <div class="flex items-center justify-center space-x-4 text-gray-600">
+                        <span>📅 September 27, 2025</span>
+                        <span>•</span>
+                        <span>👤 Christian Rey Alilin</span>
+                        <span>•</span>
+                        <span>🏷️ Academic Practice</span>
+                    </div>
+                </header>
+
+                <!-- Post Content -->
+                <div class="prose prose-lg max-w-none">
+                    <!-- REPLACE THIS SECTION WITH YOUR SECURITY BLOG CONTENT -->
+                 
+
+                    <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">When Illness Disrupts Academic Plans</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        September 20th was scheduled as our second face-to-face meeting for Advanced Technology and Project Management. However, I woke that morning with a fever, making the seven-hour journey from Butuan to Davao impossible. This unexpected situation created tension between my commitment to graduate education and the physical limitations that sometimes force professionals to adapt their plans.
+As a full-time faculty member with eight years of experience teaching IT subjects, missing classes goes against my professional standards. The demanding schedule of working Monday through Friday, then traveling for Saturday graduate classes, had finally taken its toll. Perhaps my illness was a signal that this intense pace required better management and self-care strategies.
+The fever that prevented my travel highlighted the challenges of balancing multiple demanding roles. The hectic schedule likely contributed to my weakened immune system, demonstrating how overcommitment can lead to decreased performance across all areas of responsibility.
+
+                    </p>
+
+                     <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Adapting Through Virtual Collaboration</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Despite missing the face-to-face session, technology provided a solution through our 30-minute online team meeting. This virtual gathering with my nine classmates became an exercise in project management adaptation – maintaining team momentum despite unforeseen circumstances.
+The irony was clear: we were learning about project management while simultaneously managing a project under less-than-ideal conditions. My virtual participation demonstrated how modern project teams must remain flexible when team members cannot be physically present.
+This experience revealed both possibilities and limitations of remote collaboration. While we successfully distributed tasks and maintained communication, the virtual format lacked the spontaneous discussions and relationship building that occur in face-to-face interactions. These observations will inform my future approach to virtual collaboration in both academic and professional contexts.
+
+                    </p>
+
+
+                     <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Understanding Our Project: The Ten Knowledge Areas Investigation</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        During the virtual meeting, we clarified our semester project scope: interviewing a company to explore how the ten Project Management Knowledge Areas function in real organizational contexts. This approach bridges theoretical learning with practical application, moving beyond textbook understanding to investigate actual workplace implementations.
+The project methodology resonated with my teaching philosophy. In my eight years as computer studies faculty, I consistently connect theoretical concepts with practical applications. Students struggle with abstract principles until they see workplace relevance. Our project follows this same approach, requiring us to discover how project management knowledge areas manifest in actual organizations.
+<p class="text-gray-600 leading-relaxed mb-6">The ten Project Management Knowledge Areas were distributed among our ten-member team:</p>
+                   <ul class="list-disc list-inside text-gray-600 mb-6 space-y-2">
+                        <li>Project Integration Management</li>
+                        <li>Project Scope Management</li>
+                        <li>Project Schedule Management</li>
+                        <li>Project Cost Management</li>
+                        <li>Project Quality Management</li>
+                        <li>Project Resource Management</li>
+                        <li>Project Communications Management</li>
+                        <li>Project Risk Management</li>
+                        <li>Project Procurement Management</li>
+                        <li>Project Stakeholder Management</li>
+                    </ul>
+
+                    </p>
+
+
+                     <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Selecting Project Cost Management: Strategic Professional Choice</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        When choosing my focus area, I selected Project Cost Management. This decision reflected both personal interest and professional relevance. As faculty, I observe how budget constraints affect educational institutions – from delayed technology upgrades to limited professional development opportunities. Understanding cost management principles could provide insights into institutional operations and enhance my effectiveness in academic administration.
+My choice also represented a deliberate challenge. While my teaching role involves managing classroom resources, I lack deep experience in institutional budgeting or large-scale cost management. Taking on Project Cost Management would develop skills valuable for career advancement, particularly as I work toward tenure and potentially greater administrative responsibilities.
+
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Connecting Cost Management to Academic Practice</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Project Cost Management offers rich connections between academic learning and professional practice. In computer studies programs, I regularly observe cost considerations influencing educational decisions. Technology purchases, software licensing, laboratory equipment, and infrastructure upgrades all involve cost-benefit analyses that mirror project cost management principles.
+Consider updating computer laboratory equipment – a common challenge in academic IT programs. This involves cost estimation, budget allocation, vendor comparison, procurement processes, and ongoing maintenance cost management. These activities encompass core elements of project cost management: cost estimation, budgeting, and control. Studying formal methodologies could bring more systematic approaches to similar academic situations.
+As I pursue tenure and potentially administrative roles, cost management becomes increasingly relevant. Department budgets, grant applications, research funding, and program development all require sophisticated cost management skills. Knowledge gained through this project could directly enhance effectiveness in these future responsibilities.
+
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Impact of Missing Face-to-Face Learning</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                       While virtual participation maintained team connection, I was aware of missing valuable in-person discussions and information sharing. My classmates mentioned significant content covered during the physical meeting, creating knowledge gaps requiring additional effort and peer communication to address.
+This highlighted ongoing challenges of pursuing graduate education while working full-time. The intensive teaching schedule combined with Saturday classes requiring overnight travel creates a delicate balance vulnerable to disruption. Missing even one session can create cascading effects on learning and project participation.
+As an educator, I understand the irreplaceable value of face-to-face interaction. Spontaneous discussions, nonverbal communication, and collaborative energy in physical classrooms cannot be fully replicated virtually. While technology enables participation, it cannot completely substitute for rich in-person learning environments.
+
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Professional Identity and Continuous Learning</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                       My eight-year faculty journey has shaped my professional identity around continuous learning and knowledge sharing. Teaching IT subjects in rapidly evolving fields requires constant skill updating, staying current with technological trends, and translating complex concepts into accessible learning experiences.
+The excitement I feel about learning new concepts extends naturally to graduate studies. Each project management principle can potentially enhance my effectiveness as an educator and contribute to student learning experiences. The intersection of pedagogical skills and project management knowledge creates opportunities for innovation in course design, student project supervision, and academic program development.
+However, time management remains challenging. Preparing lessons while simultaneously learning new material requires sophisticated planning and prioritization – precisely the skills project management education aims to develop. This meta-learning aspect of applying project management principles to manage my own responsibilities adds relevance to the coursework.
+
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Strategic Career Development: The Path to Tenure</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        My motivation for pursuing the Master in Information Technology degree centers on career advancement and achieving tenure. This long-term strategy requires significant short-term sacrifices, including demanding travel schedules, intensive study requirements, and balancing teaching excellence with advanced education.
+Project management principles become relevant when viewing career development strategically. Achieving tenure can be conceptualized as a multi-year project with defined deliverables, milestones, stakeholders, and success criteria. The knowledge areas we study – integration, scope, schedule, cost, quality, resource, communications, risk, procurement, and stakeholder management – all apply to personal career project management.
+For example, tenure pursuit involves scope management (defining required qualifications and accomplishments), schedule management (planning degree completion timelines), and stakeholder management (maintaining relationships with colleagues, administrators, and students). Studying these areas systematically allows applying project management discipline to career development strategy.
+
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Virtual Collaboration Skills for Modern Practice</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                       The online team meeting provided insights into virtual collaboration extending beyond immediate academic projects. In teaching, I observe increasing importance of digital collaboration skills among students and professionals. Recent technological adoption has made these skills essential for modern professional practice.
+Participating in project planning through virtual channels demonstrated both possibilities and limitations of remote collaboration. While we successfully distributed tasks and maintained communication, the experience lacked spontaneous idea generation and relationship building of face-to-face interactions.
+The experience highlighted the importance of preparation and structure in virtual meetings. Our focused 30-minute session efficiently handled task assignment and project planning, suggesting virtual collaboration can be highly effective when properly organized. These insights prove valuable for future administrative responsibilities involving virtual meeting leadership and distributed team management.
+
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Cost Management in Educational Contexts</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Focusing on Project Cost Management increases awareness of how cost considerations permeate educational environments. As computer studies faculty, I observe how budget constraints influence educational quality and student experiences. Laboratory equipment ages beyond usefulness, software licenses expire, and technology upgrades are delayed due to cost considerations.
+Understanding formal cost management methodologies could provide tools for more effectively advocating for necessary resources and demonstrating return on investment for educational technology purchases. When proposing new equipment or software, comprehensive cost-benefit analyses including long-term total cost of ownership calculations could improve funding request success rates.
+As educational institutions increasingly operate with business-like efficiency expectations, faculty understanding cost management principles may be better positioned for leadership roles. Department chairs, program directors, and academic administrators routinely make decisions involving significant cost implications. Knowledge gained studying Project Cost Management could prepare me for such responsibilities.
+
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Learning Adaptability and Resilience</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Missing the face-to-face session while maintaining virtual connection taught important lessons about adaptability and resilience in project management contexts. In real-world projects, team members inevitably face situations preventing participation in planned activities. Health issues, travel complications, family emergencies, and other unforeseen circumstances require teams to adapt while maintaining progress.
+My ability to join the online meeting despite illness demonstrated the importance of flexible communication systems and backup participation methods. In future project management situations, I will ensure critical team communications and decisions accommodate various participation methods.
+The experience reinforced the value of proactive communication. Informing teammates about my illness and travel inability enabled them to plan the online meeting and ensure my continued involvement. In professional project contexts, transparent communication about constraints enables better resource allocation and risk management.
+
+                    </p>
+
+
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Sustainable Professional Practices</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        The hectic schedule contributing to my illness serves as a reminder about sustainable professional practices. Working full-time Monday through Friday, then traveling for Saturday graduate classes, proved unsustainable short-term. This highlighted the need for better integration of self-care and health management into professional planning.
+From a project management perspective, this illustrates the importance of resource management, particularly human resource capacity planning. Just as project managers must consider team member workload capacity and sustainability, I must apply similar thinking to my own professional and academic commitments. Overcommitment can lead to decreased performance and potential failures.
+Moving forward, I plan to apply project management principles to better manage my schedule and commitments. This includes realistic estimation of time and energy requirements, building buffer time for unexpected challenges, and developing contingency plans for situations preventing full participation in planned activities.
+
+                    </p>
+
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Integration with Teaching Philosophy</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        My teaching approach emphasizes practical application of theoretical concepts. Computer studies students need to understand not just how technologies work, but their application in real professional environments. This philosophy aligns perfectly with our project management course structure emphasizing real-world application investigation.
+The company interview project mirrors investigative learning approaches I use in teaching. Rather than memorizing definitions and frameworks, students learn by exploring how concepts function in actual workplace contexts. This experiential approach typically produces deeper understanding and better retention than purely theoretical instruction.
+Studying Project Cost Management through real organizational practices simultaneously develops materials and insights that could enhance my teaching. Future courses could benefit from case studies and examples drawn from this investigation, providing students with more authentic and relevant learning experiences.
+
+                    </p>
+
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Future Applications and Professional Development</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Knowledge and skills developed through this project management course extend beyond academic requirements. They represent investments in professional capabilities serving me throughout my academic career and potentially other professional contexts. Understanding effective management of complex projects with multiple stakeholders, competing priorities, and resource constraints proves valuable in virtually any leadership role.
+Working toward tenure and potentially greater administrative responsibilities makes project management skills increasingly important. Academic programs are complex projects involving curriculum development, student recruitment, faculty coordination, resource allocation, and stakeholder management. Department initiatives, research projects, and institutional improvement efforts all benefit from systematic project management approaches.
+The specific focus on Project Cost Management provides particularly relevant tools for academic administration. Understanding accurate cost estimation, realistic budget creation, and cost performance monitoring could prove invaluable in roles involving financial responsibility for programs, departments, or institutional initiatives.
+
+                    </p>
+
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Conclusion: Integration and Forward Movement</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        This second meeting experience, despite challenges posed by illness and virtual participation, provided valuable insights into project management principles and my professional development needs. The combination of theoretical learning and practical application, individual focus areas and team collaboration, immediate academic requirements and long-term career goals creates rich learning extending beyond traditional classroom instruction.
+The virtual team meeting demonstrated both the necessity and limitations of remote collaboration in modern professional practice. These skills will prove essential as virtual teamwork becomes increasingly common in academic and professional environments.
+Most significantly, focusing on Project Cost Management bridges my current computer studies faculty role with future administrative responsibilities and career advancement goals. By studying cost management principles through real-world organizational investigations, I develop knowledge and skills enhancing my effectiveness as an educator while preparing me for greater leadership responsibilities.
+The journey toward tenure through graduate education is itself a complex project requiring careful management of scope, schedule, resources, and stakeholders. Applying project management principles to this personal and professional endeavor increases the likelihood of successful outcomes while maintaining teaching and service quality.
+Looking ahead, I am prepared to investigate how Project Cost Management principles apply in real organizational contexts. This investigation will fulfill academic requirements while providing insights that could transform my approach to resource planning, budget advocacy, and financial decision-making in current and future professional roles.
+
+                    </p>
+                </div>
+
+                <!-- Post Footer -->
+                <footer class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium">Lens of Academic Practice</span>
+                        <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">Virtual Collaboration</span>
+                        <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-medium">The Path to Tenure</span>
+                    </div>
+                </footer>
+            </article>
+        </div>
+        <!-- End of Entry 2 -->
+           <!-- Entry 3 -->
+        <div id="entry3-page" class="page-content" style="display: none;">
+            <article class="bg-white rounded-xl shadow-lg p-8 mb-12">
+                <!-- Post Header -->
+                <header class="mb-8 text-center border-b border-gray-200 pb-6">
+                    <h1 class="text-4xl font-bold text-gray-800 mb-4">
+                        <!-- REPLACE WITH YOUR SECURITY BLOG TITLE -->
+                        Entry 3: A Day Away From Class
+                    </h1>
+                    <div class="flex items-center justify-center space-x-4 text-gray-600">
+                        <span>📅 December 20, 2025</span>
+                        <span>•</span>
+                        <span>👤 Christian Rey Alilin</span>
+                        <span>•</span>
+                        <span>🏷️ Balancing Responsibilities</span>
+                    </div>
+                </header>
+
+                <!-- Post Content -->
+                <div class="prose prose-lg max-w-none">
+                    <!-- REPLACE THIS SECTION WITH YOUR SECURITY BLOG CONTENT -->
+                 
+
+                    <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Staying Home</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                 This time, I wasn’t able to attend class because I came down with a fever. Considering the long 7–8 hour
+                  trip from Butuan to Davao, I decided it was best to stay home and focus on recovery while also trying to make
+                   progress on my projects.
+
+                    </p>
+
+                     <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Morning Routine</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        The day started in a familiar way. From 9 AM until noon, I took care of my toddler while 
+                        his mother worked from home. During those hours, I kept him entertained with play and small 
+                        activities, waiting for his “Nanay” and “Tatay” to arrive. As I watched him laugh and run around,
+                         I couldn’t help but wonder what my classmates were doing in Davao. Were they enjoying another lively 
+                         session with our facilitator? Were they overwhelmed with information, or maybe just having a relaxed 
+                         discussion? I didn’t know, and I had to accept that missing class meant missing those shared experiences.
+                    </p>
+
+
+                     <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4"></h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        As lunchtime approached, I shifted from playtime to the kitchen. Cooking rice, chopping vegetables, 
+                        and preparing a simple meal became part of the rhythm of the day. My son wandered in and out, curious 
+                        about what I was making, sometimes tugging at my shirt for attention. These interruptions slowed me down,
+                         but they also reminded me of the balance I was learning to maintain—between family responsibilities and 
+                         academic commitments. By the time his mother stepped out from her workspace, lunch was ready. We sat together 
+                         as a family, sharing food and stories about our morning.
+                        </p>
+                 
+
+
+                     <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Afternoon Focus</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                     After lunch, my son’s grandparents arrived to take over. With their help, I finally had a few hours to focus
+                      on my academic work. I opened my laptop, reviewed pending tasks, and tried to move forward with my projects. 
+                      Even though I wasn’t in class, I realized I could still apply the principles of project management at home. 
+                      Organizing time, managing responsibilities, and working despite limitations were lessons that extended beyond
+                       the classroom walls.
+
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Reflection</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        The fever slowed me down, but I pushed through, taking breaks when needed. Missing one session didn’t mean falling
+                         behind completely. What mattered was consistency and the willingness to catch up. By evening, I felt a small sense of
+                          accomplishment. I hadn’t been in Davao, but I had managed to balance family, health, and academic responsibilities in my own way.
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Lessons Learned</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                    This day reminded me that learning doesn’t only happen in class. It happens in the patience of caring for a child, in the 
+                    discipline of continuing work despite illness, and in the humility of accepting that we can’t always be everywhere at once. 
+                    Growth takes many forms, and even in absence, there are lessons worth carrying forward.
+
+                    </p>
+
+                
+                </div>
+
+                <!-- Post Footer -->
+                <footer class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium">AcademicJourney</span>
+                        <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">Balancing Responsibilitie</span>
+                        <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-medium">Reflections</span>
+                    </div>
+                </footer>
+            </article>
+        </div>
+        <!-- End of Entry 3 -->
+
+ <!-- Entry 4 -->
+        <div id="entry4-page" class="page-content" style="display: none;">
+            <article class="bg-white rounded-xl shadow-lg p-8 mb-12">
+                <!-- Post Header -->
+                <header class="mb-8 text-center border-b border-gray-200 pb-6">
+                    <h1 class="text-4xl font-bold text-gray-800 mb-4">
+                        <!-- REPLACE WITH YOUR SECURITY BLOG TITLE -->
+                        Entry 4: Sleepless Preparation and the Weight of Presentation
+                    </h1>
+                    <div class="flex items-center justify-center space-x-4 text-gray-600">
+                        <span>📅 December 20, 2025</span>
+                        <span>•</span>
+                        <span>👤 Christian Rey Alilin</span>
+                        <span>•</span>
+                        <span>🏷️ A Day of Travel, Panic, and Lessons Learned</span>
+                    </div>
+                </header>
+
+                <!-- Post Content -->
+                <div class="prose prose-lg max-w-none">
+                    <!-- REPLACE THIS SECTION WITH YOUR SECURITY BLOG CONTENT -->
+                 
+
+                    <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Journey Before the Presentation</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                 The day before our scheduled presentation was already exhausting. Traveling from Butuan to Davao
+                  is no small feat—it takes seven to eight hours by bus, and the trip itself drains both body and mind. By the
+                   time I reached our lodging house, I was already worn out. My body craved rest, but my mind refused to settle. I knew I 
+                   had to finish preparing my analysis, and the pressure of the upcoming presentation kept me awake.
+Instead of lying down to recover from the long journey, I opened my laptop and began working. The project required me to analyze 
+the price book, a task that demanded focus and precision. Numbers, comparisons, and interpretations filled my screen as I tried to make 
+sense of the data. Hours passed unnoticed. I was so absorbed in the work that I barely realized how late it had become.
+Creating the PowerPoint presentation was the next step. I wanted it to be clear, professional, and easy to follow. Each slide had 
+to reflect not only the analysis but also my understanding of the subject. I adjusted fonts, aligned charts, and rehearsed in my head how
+ I would explain each point. The more I worked, the more I felt the weight of responsibility. This wasn’t just about presenting slides—it was
+  about proving my capability as a Master in IT student.
+
+                    </p>
+
+                     <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Rush to School</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        By the time I looked at the clock, I was shocked. It was already time for school. Panic set in. I hadn’t 
+                        slept properly, and my body was heavy with fatigue. I rushed to get ready, barely managing to take a quick 
+                        bath before heading out. My mind was racing: Did I prepare enough? Will I be able to explain clearly?
+When I arrived at the classroom, the instructor was already discussing the project. His voice carried authority, and the atmosphere 
+was serious. I felt the tension rise within me. This was the moment I had been preparing for, yet I wasn’t sure if I was ready.
+                    </p>
+
+
+                     <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">The Presentation: Panic and Pressure</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                  When my turn came, I stood in front of the class with my slides ready. But the lack of sleep and the overwhelming
+                  pressure caught up with me. My heart raced, my hands trembled, and I felt the onset of a panic attack. The words I 
+                  had rehearsed in my head seemed to vanish. Instead of delivering a smooth and confident presentation, I stumbled. My
+                   explanations were incomplete, my thoughts scattered.
+The instructor noticed my struggle. Rather than dismissing me, he gave me detailed feedback—points on what I should improve, areas where
+ my analysis needed more depth, and suggestions on how to strengthen my project. At that moment, I felt embarrassed, but I also realized the
+  value of constructive criticism. His comments weren’t meant to discourage me; they were meant to guide me toward improvement.
+                        </p>
+                 
+
+
+                     <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Lunch Break: A Moment of Relief</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                   After the intense morning session, we went for lunch. Sitting down with classmates, I felt a mix of exhaustion 
+                   and relief. The food provided comfort, and the casual conversations helped ease the tension. We shared thoughts 
+                   about the presentation, laughed at small mistakes, and encouraged one another. It reminded me that we were all in 
+                   this journey together, facing similar challenges and learning along the way.
+
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Afternoon Session: Continuing Under Fatigue</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        The afternoon session was supposed to be handled by another instructor, but since our presentations were
+                        still ongoing, our facilitator asked to continue with us. Despite my fatigue, I tried to stay attentive.
+                        The discussions were important, and I didn’t want to miss any insights.
+Every minute felt heavier, though. With little sleep and the stress of the morning, my body was begging for rest. I fought to keep 
+my eyes open, scribbling notes and forcing myself to stay engaged. It was a test of endurance—both mental and physical.
+                    </p>
+
+                       <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Returning to the Lodging House</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                   When the session finally ended, I wasted no time. I headed straight back to the lodging house, dragging my tired body along.
+                    The moment I lay down, I felt the weight of the day pressing on me. Sleep came quickly, and it was the kind of deep rest that 
+                    only exhaustion can bring.
+Later, I prepared to travel back home. The journey felt longer than usual, but it also gave me time to reflect. I thought about the mistakes I made 
+during the presentation, the feedback I received, and the lessons I could carry forward.
+                    </p>
+
+
+                         <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Reflections: Lessons From a Difficult Day</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+              That day taught me several important lessons:
+<ul>
+    <li>Preparation requires balance. Working all night without rest may seem like dedication, but it can backfire. Fatigue can ruin even the best-prepared presentation.</li>
+    <li>Constructive criticism is valuable. The instructor’s points highlighted areas I hadn’t considered. Instead of feeling defeated, I realized that feedback is part of growth.</li>
+    <li>Endurance matters. Academic life isn’t just about intellect—it’s also about resilience. Surviving long travel, sleepless nights, and demanding sessions requires strength.</li>
+    <li>Community helps. Sharing lunch and conversations with classmates reminded me that I wasn’t alone. We support each other through challenges.</li>
+</ul>
+                    </p>
+
+
+
+                         <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">Conclusion: Growth Through Struggle</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                    The day was exhausting, frustrating, and humbling. Yet it was also transformative. I
+                     learned that mistakes are part of the process, and that growth often comes through struggle. 
+                     Presentations aren’t just about showing what you know—they’re about learning how to communicate
+                      under pressure, how to accept feedback, and how to keep moving forward despite setbacks.
+As I continue my journey, I carry with me the memory of that sleepless night, the panic of standing before the class,
+ and the relief of finding lessons in failure. It wasn’t my best performance, but it was one of my most important learning experiences.
+                    </p>
+
+
+                
+                </div>
+
+                <!-- Post Footer -->
+                <footer class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium">Presentation Challenges</span>
+                        <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-medium">Lessons Learned</span>
+                        <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-medium">Resilience</span>
+                    </div>
+                </footer>
+            </article>
+        </div>
+        <!-- End of Entry 4 -->
+
+
+        <!-- About Author Section -->
+        <section class="bg-white rounded-xl shadow-lg p-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">About the Author</h3>
+            <div class="flex items-start space-x-4">
+                <div class="w-80 h-20 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-xl font-bold">
+                <img src="img/me_1.png" alt="Christian Rey" width="150" height="150">
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-2">Christian Rey Alilin</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        I'm a Full-Time Faculty member at Father Saturnino Urios University, based in Butuan City.
+                        Currently pursuing my Master of Information Technology (MIT) at the University of Southeastern Philippines in Davao,
+                        I'm passionate about education and committed to continuous learning. I strive to bridge traditional teaching methods with
+                        modern technology to create meaningful learning experiences for my students.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center space-x-3 mb-4">
+           
+       
+            </div>
+            <p class="text-gray-400 mb-4">
+                Sharing insights and knowledge about Project Management
+            </p>
+            <div class="text-gray-500 text-sm">
+                <p>&copy; 2025 Christian Rey Alilin. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Page navigation functionality
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page-content');
+            pages.forEach(page => {
+                page.style.display = 'none';
+            });
+            
+            // Remove active class from all nav buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('text-red-300', 'font-bold');
+                btn.classList.add('hover:text-blue-200');
+            });
+            
+            // Show selected page
+            const targetPage = document.getElementById(pageId + '-page');
+            if (targetPage) {
+                targetPage.style.display = 'block';
+            }
+            
+            // Highlight active nav button
+            const activeBtn = document.getElementById(pageId + '-btn');
+            if (activeBtn) {
+                activeBtn.classList.add('text-red-300', 'font-bold');
+                activeBtn.classList.remove('hover:text-blue-200');
+            }
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        // Initialize with home page
+        document.addEventListener('DOMContentLoaded', function() {
+            showPage('home');
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98570eb98483fec8',t:'MTc1ODkzNDc1Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
